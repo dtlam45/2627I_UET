@@ -1,0 +1,130 @@
+bài 1:
+def Max_Of_Two(a: int, b: int):
+    if a > b:
+      return a
+    else:
+      return b
+a, b = map(int, input().split())
+print(Max_Of_Two(a, b))
+
+bài 2:
+def swap(a, b):
+  return b, a
+
+x, y = map(int, input().split())
+x, y = swap(x, y)
+print(x, y)
+ bài 3:
+ def is_prime_number(x:int):
+  if x<=1:
+    return False
+  else:
+   for i in range(2,x):
+     if x%i==0:
+       return False
+   return True
+       
+
+x = int(input())
+print(is_prime_number(x))
+
+bài 4:
+def factorial(n: int):
+  if n==0:
+    return 1
+  else:
+    for i in range(1,n):
+      n *= i
+    return n
+  
+
+n = int(input())
+print(factorial(n))
+
+bài 5:
+def hamming_distance(x: int, y: int) -> int:
+  so_lan = 0
+  while x>0 or y>0:
+    if x%2 != y%2:
+      so_lan += 1
+    x //=2
+    y //=2
+  return so_lan
+
+x, y = map(int, input().split())
+print(hamming_distance(x, y))
+
+bài 6:
+def is_perfect_number(x:int) -> bool:
+  if x<=1:
+    return False
+  tong = 1
+  for i in range(2,x):
+    if x%i==0:
+      tong += i
+      if tong == x:
+        return True
+      else:
+        return False
+
+x = int(input())
+print(is_perfect_number(x))
+
+bài 7:
+def sum_of_digits(n: int) -> int:
+  tong = 0
+  while n>0:
+    tong += n%10
+    n //=10
+  return tong
+
+n = int(input())
+print(sum_of_digits(n))
+
+bài 8:
+def index_of_k(arr, k) -> int:
+  for i in range(len(arr)):
+    if arr[i]==k:
+      return i + 1
+  return -1
+
+if __name__ ==  "__main__":
+    arr = list(map(int, input().split()))
+    k = int(input())
+    print (index_of_k(arr, k))
+
+bài 9:
+def fib(n: int) -> int:
+  if n<1:
+    return n
+  a, b = 0, 1
+  for i in range(2, n+1):
+    a, b = b, a+b
+  return b
+                
+n = int(input())
+print(fib(n))
+
+bài 10:
+def uses_only(word: str, available: str) -> bool:
+  word = word.lower()
+  available = available.lower()
+  for char in word:
+    if char not in available:
+      return False
+  return True
+
+def uses_all(word: str, required: str) -> bool:
+  word = word.lower()
+  required = required.lower()
+  for char in required:
+    if char not in word:
+      return False
+  return True
+  
+word = input()
+letters = input()
+print(uses_only(word, letters))
+print(uses_all(word, letters))
+
+bài 11, 12 e chưa bt làm ạ
